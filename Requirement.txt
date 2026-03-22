@@ -1,0 +1,6 @@
+openai
+chromadb
+pdfplumber
+fastapi
+uvicorn
+python-dotenv
